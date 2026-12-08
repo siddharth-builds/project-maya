@@ -86,4 +86,4 @@ All conversational copy and screening logic live outside the Python source in co
 - **reply_reminder_message** — Prompt sent if an applicant replies without quoting the questionnaire.
 - **pass_message_template** & **fail_message** — Automated candidate responses (supports {manager_username}).
 - **screening_criteria** — Rubric passed to the LLM evaluator defining pass/fail thresholds.
-
+---
