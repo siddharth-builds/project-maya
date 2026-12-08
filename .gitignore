@@ -1,0 +1,17 @@
+# Python & virtual environment
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets & local runtime state
+.env
+*.session
+*.session-journal
+*.db
+*.db-journal
+
+# IDE & OS
+.vscode/
+.DS_Store
+Thumbs.db
