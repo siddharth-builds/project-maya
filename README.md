@@ -56,7 +56,7 @@ git clone https://github.com/siddharth-builds/project-maya.git
 cd project-maya
 ```
 
-Configure environment variables:
+2. **Configure environment variables:**
 
 Copy .env.example to .env and fill in your credentials:
 
@@ -68,13 +68,21 @@ copy .env.example .env
 - **OPENROUTER_API_KEY** — Obtain from openrouter.ai/keys.
 - **MANAGER_USERNAME** & **MANAGER_CHAT_ID** — Target manager handle for candidate handoff and chat ID (me for Saved Messages) for evaluation alerts.
 
-Launch the userbot:
+3. **Run the setup and launcher script:**
 
 ```powershell
 .\setup_and_run.bat
 ```
 
-The script creates a local venv, installs dependencies from requirements.txt, and prompts for your Telegram phone number and login code on first run.
+This automatically creates a local `venv` and installs dependencies from `requirements.txt`.
+
+4. **Complete first-time Telegram authorization:**
+
+   When Telethon prompts you in the terminal on first launch:
+
+   - Enter your Telegram phone number in international format (e.g., `+7xxx-xxx-xx-xx`).
+   - Enter the 5-digit login code sent to your Telegram app (and your 2FA cloud password if enabled).
+   - Telethon saves the session locally to `maya_session.session` so subsequent runs start listening immediately without re-authenticating.
 
 ---
 
