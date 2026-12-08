@@ -52,7 +52,7 @@ project-maya/
 1. **Clone the repository:**
 
 ```powershell
-git clone [https://github.com/siddharth-builds/project-maya.git](https://github.com/siddharth-builds/project-maya.git)
+git clone https://github.com/siddharth-builds/project-maya.git
 cd project-maya
 ```
 
@@ -87,15 +87,3 @@ All conversational copy and screening logic live outside the Python source in co
 - **pass_message_template** & **fail_message** — Automated candidate responses (supports {manager_username}).
 - **screening_criteria** — Rubric passed to the LLM evaluator defining pass/fail thresholds.
 
----
-
-### How to Update It on GitHub
-
-1. Replace the contents of `README.md` in VS Code with the markdown above and save (`Ctrl + S`).
-2. Also check `.env.example` so `MANAGER_USERNAME=@manager_username` is generic there while `@Dmitry_Nilsen` remains only in your local `.env`[cite: 28].
-3. Commit and push the update:
-   ```powershell
-   git add README.md .env.example
-   git commit -m "docs: refine README with architecture flow and sanitize example config"
-   git push
-   ```
